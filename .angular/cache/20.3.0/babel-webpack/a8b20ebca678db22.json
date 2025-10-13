@@ -1,0 +1,1 @@
+{"ast":null,"code":"var t = {\n    gap: \"0.5rem\",\n    transitionDuration: \"{transition.duration}\"\n  },\n  a = {\n    root: t\n  };\nexport { a as default, t as root }; //# sourceMappingURL=index.mjs.map","map":null,"metadata":{},"sourceType":"module","externalDependencies":[]}

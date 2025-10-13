@@ -1,0 +1,1 @@
+{"ast":null,"code":"var r = {\n    gap: \"0.5rem\"\n  },\n  t = {\n    width: \"2.5rem\",\n    sm: {\n      width: \"2rem\"\n    },\n    lg: {\n      width: \"3rem\"\n    }\n  },\n  e = {\n    root: r,\n    input: t\n  };\nexport { e as default, t as input, r as root }; //# sourceMappingURL=index.mjs.map","map":null,"metadata":{},"sourceType":"module","externalDependencies":[]}

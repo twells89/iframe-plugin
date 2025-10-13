@@ -1,0 +1,1 @@
+{"ast":null,"code":"\"use strict\";\n\nObject.defineProperty(exports, \"__esModule\", {\n  value: true\n});\nexports.PluginContext = void 0;\nconst react_1 = require(\"react\");\nconst client_1 = require(\"../client\");\nexports.PluginContext = (0, react_1.createContext)(client_1.client);","map":null,"metadata":{},"sourceType":"script","externalDependencies":[]}
